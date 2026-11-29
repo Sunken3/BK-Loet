@@ -1,8 +1,791 @@
 {
- "uppdaterad": "2026-11-22",
+ "uppdaterad": "2026-11-29",
  "saesong": "Säsong 2026/27",
  "saesongId": 2026,
  "matcher": [
+  {
+   "id": 3304433,
+   "omgang": 10,
+   "datum": "2026-11-28",
+   "tid": "15:00",
+   "hemma": "BK Prana",
+   "borta": "BK Saiwa",
+   "hemmaKlubbId": 7351,
+   "bortaKlubbId": 56025,
+   "hall": "Skellefteå Bowlingkompaniet",
+   "oljeprofil": "EA 42 2026",
+   "spelad": true,
+   "hemmaPoang": 11,
+   "bortaPoang": 9,
+   "hemmaKaglor": 5582,
+   "bortaKaglor": 5636,
+   "serier": [
+    {
+     "serie": 1,
+     "hemmaKaglor": 1420,
+     "bortaKaglor": 1326,
+     "hemmaPoang": 4,
+     "bortaPoang": 1
+    },
+    {
+     "serie": 2,
+     "hemmaKaglor": 1402,
+     "bortaKaglor": 1354,
+     "hemmaPoang": 4,
+     "bortaPoang": 1
+    },
+    {
+     "serie": 3,
+     "hemmaKaglor": 1384,
+     "bortaKaglor": 1388,
+     "hemmaPoang": 1,
+     "bortaPoang": 4
+    },
+    {
+     "serie": 4,
+     "hemmaKaglor": 1376,
+     "bortaKaglor": 1568,
+     "hemmaPoang": 2,
+     "bortaPoang": 3
+    }
+   ],
+   "spelare": {
+    "hemma": [
+     {
+      "namn": "Peter Forsgren",
+      "licens": "M190291PET02",
+      "serier": [
+       182,
+       214,
+       177,
+       193
+      ],
+      "total": 766,
+      "banpoang": 3
+     },
+     {
+      "namn": "Mikael Boström",
+      "licens": "M211088MIK01",
+      "serier": [
+       222,
+       170,
+       181,
+       176
+      ],
+      "total": 749,
+      "banpoang": 3
+     },
+     {
+      "namn": "Sara Almqvist",
+      "licens": "K070994SAR01",
+      "serier": [
+       206,
+       192,
+       155,
+       158
+      ],
+      "total": 711,
+      "banpoang": 3
+     },
+     {
+      "namn": "Joakim Boström",
+      "licens": "M220590JOA01",
+      "serier": [
+       179,
+       176,
+       166,
+       190
+      ],
+      "total": 711,
+      "banpoang": 2
+     },
+     {
+      "namn": "Mikael Lundström",
+      "licens": "M230470MIK01",
+      "serier": [
+       158,
+       169,
+       188,
+       188
+      ],
+      "total": 703,
+      "banpoang": 2
+     },
+     {
+      "namn": "Niklas Fjellström",
+      "licens": "M241084NIK01",
+      "serier": [
+       162,
+       180,
+       177,
+       171
+      ],
+      "total": 690,
+      "banpoang": 1
+     },
+     {
+      "namn": "Maja Öberg",
+      "licens": "K270996MAJ01",
+      "serier": [
+       163,
+       153,
+       181,
+       173
+      ],
+      "total": 670,
+      "banpoang": 3
+     },
+     {
+      "namn": "Daniel Nyman",
+      "licens": "M230186DAN01",
+      "serier": [
+       148,
+       148,
+       159,
+       127
+      ],
+      "total": 582,
+      "banpoang": 1
+     }
+    ],
+    "borta": [
+     {
+      "namn": "Linus Hedman",
+      "licens": "M181109LIN01",
+      "serier": [
+       163,
+       196,
+       225,
+       277
+      ],
+      "total": 861,
+      "banpoang": 2
+     },
+     {
+      "namn": "Andreas Jonsson",
+      "licens": "M280579AND01",
+      "serier": [
+       185,
+       203,
+       225,
+       165
+      ],
+      "total": 778,
+      "banpoang": 4
+     },
+     {
+      "namn": "Jesper Hansson",
+      "licens": "M110595JES02",
+      "serier": [
+       201,
+       175,
+       169,
+       203
+      ],
+      "total": 748,
+      "banpoang": 1
+     },
+     {
+      "namn": "Andreas Fjällström",
+      "licens": "M291272AND03",
+      "serier": [
+       197,
+       148,
+       157,
+       211
+      ],
+      "total": 713,
+      "banpoang": 2
+     },
+     {
+      "namn": "Hannes Bergström",
+      "licens": "M140108HAN01",
+      "serier": [
+       142,
+       166,
+       148,
+       209
+      ],
+      "total": 665,
+      "banpoang": 4
+     },
+     {
+      "namn": "Kevin Westberg",
+      "licens": "M130511KEV01",
+      "serier": [
+       143,
+       160,
+       163,
+       169
+      ],
+      "total": 635,
+      "banpoang": 0
+     },
+     {
+      "namn": "Sven Hedman",
+      "licens": "M230773SVE01",
+      "serier": [
+       151,
+       172,
+       144,
+       0
+      ],
+      "total": 467,
+      "banpoang": 1
+     },
+     {
+      "namn": "Oscar Hellström",
+      "licens": "M240309OSC01",
+      "serier": [
+       157,
+       155,
+       129,
+       0
+      ],
+      "total": 441,
+      "banpoang": 0
+     },
+     {
+      "namn": "Benny Linder",
+      "licens": "M220982BEN01",
+      "serier": [
+       138,
+       190,
+       0,
+       0
+      ],
+      "total": 328,
+      "banpoang": 0
+     }
+    ]
+   }
+  },
+  {
+   "id": 3304426,
+   "omgang": 10,
+   "datum": "2026-11-28",
+   "tid": "09:40",
+   "hemma": "Jonsta BK",
+   "borta": "BK Saiwa",
+   "hemmaKlubbId": 7347,
+   "bortaKlubbId": 56025,
+   "hall": "Lycksele Bowlinghall",
+   "oljeprofil": "EA 46 2026",
+   "spelad": true,
+   "hemmaPoang": 3,
+   "bortaPoang": 17,
+   "hemmaKaglor": 5956,
+   "bortaKaglor": 6661,
+   "serier": [
+    {
+     "serie": 1,
+     "hemmaKaglor": 1452,
+     "bortaKaglor": 1636,
+     "hemmaPoang": 0,
+     "bortaPoang": 5
+    },
+    {
+     "serie": 2,
+     "hemmaKaglor": 1447,
+     "bortaKaglor": 1738,
+     "hemmaPoang": 0,
+     "bortaPoang": 5
+    },
+    {
+     "serie": 3,
+     "hemmaKaglor": 1563,
+     "bortaKaglor": 1652,
+     "hemmaPoang": 2,
+     "bortaPoang": 3
+    },
+    {
+     "serie": 4,
+     "hemmaKaglor": 1494,
+     "bortaKaglor": 1635,
+     "hemmaPoang": 1,
+     "bortaPoang": 4
+    }
+   ],
+   "spelare": {
+    "hemma": [
+     {
+      "namn": "Isak Windelås",
+      "licens": "M061002ISA01",
+      "serier": [
+       215,
+       151,
+       204,
+       222
+      ],
+      "total": 792,
+      "banpoang": 1
+     },
+     {
+      "namn": "Torbjörn Westerlund",
+      "licens": "M051076TOR01",
+      "serier": [
+       178,
+       203,
+       226,
+       172
+      ],
+      "total": 779,
+      "banpoang": 1
+     },
+     {
+      "namn": "Anders Olofsson",
+      "licens": "M261085AND02",
+      "serier": [
+       176,
+       216,
+       179,
+       193
+      ],
+      "total": 764,
+      "banpoang": 0
+     },
+     {
+      "namn": "Göte Windelås",
+      "licens": "M151171GÖT01",
+      "serier": [
+       186,
+       200,
+       179,
+       199
+      ],
+      "total": 764,
+      "banpoang": 1
+     },
+     {
+      "namn": "Mattias Jonsson",
+      "licens": "M220873MAT01",
+      "serier": [
+       185,
+       193,
+       201,
+       179
+      ],
+      "total": 758,
+      "banpoang": 1
+     },
+     {
+      "namn": "Mikael Pallin",
+      "licens": "M011262MIK08",
+      "serier": [
+       171,
+       173,
+       194,
+       212
+      ],
+      "total": 750,
+      "banpoang": 1
+     },
+     {
+      "namn": "Peter Andersson",
+      "licens": "M120973PET02",
+      "serier": [
+       173,
+       183,
+       147,
+       155
+      ],
+      "total": 658,
+      "banpoang": 0
+     },
+     {
+      "namn": "Mauritz Ernefjäll",
+      "licens": "M080575MAU01",
+      "serier": [
+       233,
+       162,
+       0,
+       0
+      ],
+      "total": 395,
+      "banpoang": 1
+     },
+     {
+      "namn": "Mathias Eriksson",
+      "licens": "M081172MAT01",
+      "serier": [
+       168,
+       128,
+       0,
+       0
+      ],
+      "total": 296,
+      "banpoang": 0
+     }
+    ],
+    "borta": [
+     {
+      "namn": "Linus Hedman",
+      "licens": "M181109LIN01",
+      "serier": [
+       222,
+       256,
+       228,
+       238
+      ],
+      "total": 944,
+      "banpoang": 3
+     },
+     {
+      "namn": "Benny Linder",
+      "licens": "M220982BEN01",
+      "serier": [
+       268,
+       202,
+       194,
+       222
+      ],
+      "total": 886,
+      "banpoang": 3
+     },
+     {
+      "namn": "Kim Zetterberg",
+      "licens": "M060900KIM01",
+      "serier": [
+       207,
+       216,
+       210,
+       227
+      ],
+      "total": 860,
+      "banpoang": 3
+     },
+     {
+      "namn": "Andreas Jonsson",
+      "licens": "M280579AND01",
+      "serier": [
+       216,
+       202,
+       201,
+       213
+      ],
+      "total": 832,
+      "banpoang": 3
+     },
+     {
+      "namn": "Jesper Hansson",
+      "licens": "M110595JES02",
+      "serier": [
+       152,
+       264,
+       216,
+       190
+      ],
+      "total": 822,
+      "banpoang": 3
+     },
+     {
+      "namn": "Kevin Westberg",
+      "licens": "M130511KEV01",
+      "serier": [
+       207,
+       181,
+       196,
+       235
+      ],
+      "total": 819,
+      "banpoang": 4
+     },
+     {
+      "namn": "Hannes Bergström",
+      "licens": "M140108HAN01",
+      "serier": [
+       185,
+       202,
+       227,
+       162
+      ],
+      "total": 776,
+      "banpoang": 3
+     },
+     {
+      "namn": "Sven Hedman",
+      "licens": "M230773SVE01",
+      "serier": [
+       179,
+       215,
+       180,
+       0
+      ],
+      "total": 574,
+      "banpoang": 3
+     },
+     {
+      "namn": "Oscar Hellström",
+      "licens": "M240309OSC01",
+      "serier": [
+       148,
+       0,
+       0,
+       0
+      ],
+      "total": 148,
+      "banpoang": 1
+     }
+    ]
+   }
+  },
+  {
+   "id": 3304429,
+   "omgang": 9,
+   "datum": "2026-11-26",
+   "tid": "19:00",
+   "hemma": "BK Prana",
+   "borta": "Piteå BK",
+   "hemmaKlubbId": 7351,
+   "bortaKlubbId": 6730,
+   "hall": "Skellefteå Bowlingkompaniet",
+   "oljeprofil": "EA 42 2026",
+   "spelad": true,
+   "hemmaPoang": 12,
+   "bortaPoang": 8,
+   "hemmaKaglor": 6157,
+   "bortaKaglor": 5938,
+   "serier": [
+    {
+     "serie": 1,
+     "hemmaKaglor": 1579,
+     "bortaKaglor": 1522,
+     "hemmaPoang": 3,
+     "bortaPoang": 2
+    },
+    {
+     "serie": 2,
+     "hemmaKaglor": 1549,
+     "bortaKaglor": 1492,
+     "hemmaPoang": 3,
+     "bortaPoang": 2
+    },
+    {
+     "serie": 3,
+     "hemmaKaglor": 1576,
+     "bortaKaglor": 1446,
+     "hemmaPoang": 4,
+     "bortaPoang": 1
+    },
+    {
+     "serie": 4,
+     "hemmaKaglor": 1453,
+     "bortaKaglor": 1478,
+     "hemmaPoang": 2,
+     "bortaPoang": 3
+    }
+   ],
+   "spelare": {
+    "hemma": [
+     {
+      "namn": "Peter Forsgren",
+      "licens": "M190291PET02",
+      "serier": [
+       188,
+       242,
+       197,
+       220
+      ],
+      "total": 847,
+      "banpoang": 3
+     },
+     {
+      "namn": "Joakim Boström",
+      "licens": "M220590JOA01",
+      "serier": [
+       204,
+       222,
+       177,
+       210
+      ],
+      "total": 813,
+      "banpoang": 2
+     },
+     {
+      "namn": "Mikael Boström",
+      "licens": "M211088MIK01",
+      "serier": [
+       193,
+       176,
+       220,
+       191
+      ],
+      "total": 780,
+      "banpoang": 3
+     },
+     {
+      "namn": "Sara Almqvist",
+      "licens": "K070994SAR01",
+      "serier": [
+       173,
+       203,
+       195,
+       200
+      ],
+      "total": 771,
+      "banpoang": 2
+     },
+     {
+      "namn": "Niklas Fjellström",
+      "licens": "M241084NIK01",
+      "serier": [
+       203,
+       170,
+       214,
+       169
+      ],
+      "total": 756,
+      "banpoang": 2
+     },
+     {
+      "namn": "Mikael Lundström",
+      "licens": "M230470MIK01",
+      "serier": [
+       202,
+       211,
+       172,
+       154
+      ],
+      "total": 739,
+      "banpoang": 2
+     },
+     {
+      "namn": "Anders Wiklund",
+      "licens": "M280564AND01",
+      "serier": [
+       236,
+       141,
+       212,
+       150
+      ],
+      "total": 739,
+      "banpoang": 2
+     },
+     {
+      "namn": "Olle Ivert",
+      "licens": "M290453OLL01",
+      "serier": [
+       180,
+       184,
+       189,
+       159
+      ],
+      "total": 712,
+      "banpoang": 2
+     },
+     {
+      "namn": "Arne Boström",
+      "licens": "M060856ARN01",
+      "serier": [
+       0,
+       0,
+       0,
+       0
+      ],
+      "total": 0,
+      "banpoang": 0
+     }
+    ],
+    "borta": [
+     {
+      "namn": "Filip Axheim",
+      "licens": "M060997FIL01",
+      "serier": [
+       239,
+       184,
+       183,
+       193
+      ],
+      "total": 799,
+      "banpoang": 2
+     },
+     {
+      "namn": "Mattias Johansson",
+      "licens": "M210698MAT01",
+      "serier": [
+       200,
+       226,
+       172,
+       193
+      ],
+      "total": 791,
+      "banpoang": 2
+     },
+     {
+      "namn": "Linus Aldrin",
+      "licens": "M091202LIN01",
+      "serier": [
+       187,
+       190,
+       202,
+       181
+      ],
+      "total": 760,
+      "banpoang": 2
+     },
+     {
+      "namn": "Andreas Wikström",
+      "licens": "M221091AND01",
+      "serier": [
+       197,
+       158,
+       178,
+       208
+      ],
+      "total": 741,
+      "banpoang": 2
+     },
+     {
+      "namn": "Sebastian Gabrielsson",
+      "licens": "M110994SEB01",
+      "serier": [
+       176,
+       212,
+       182,
+       156
+      ],
+      "total": 726,
+      "banpoang": 2
+     },
+     {
+      "namn": "Stefan Snell",
+      "licens": "M110579STE01",
+      "serier": [
+       185,
+       158,
+       168,
+       202
+      ],
+      "total": 713,
+      "banpoang": 2
+     },
+     {
+      "namn": "Jörgen Iversen",
+      "licens": "M060771JÖR01",
+      "serier": [
+       176,
+       189,
+       159,
+       181
+      ],
+      "total": 705,
+      "banpoang": 1
+     },
+     {
+      "namn": "Carl Wikhede",
+      "licens": "M250368CAR01",
+      "serier": [
+       162,
+       175,
+       202,
+       164
+      ],
+      "total": 703,
+      "banpoang": 1
+     }
+    ]
+   }
+  },
   {
    "id": 3304430,
    "omgang": 9,
@@ -811,263 +1594,6 @@
    }
   },
   {
-   "id": 3304427,
-   "omgang": 8,
-   "datum": "2026-11-14",
-   "tid": "11:00",
-   "hemma": "BK Flash",
-   "borta": "Junsele BK",
-   "hemmaKlubbId": 7478,
-   "bortaKlubbId": 45724,
-   "hall": "Härnösand Parkaden",
-   "oljeprofil": "EA 42 2026",
-   "spelad": true,
-   "hemmaPoang": 11,
-   "bortaPoang": 9,
-   "hemmaKaglor": 6403,
-   "bortaKaglor": 6117,
-   "serier": [
-    {
-     "serie": 1,
-     "hemmaKaglor": 1674,
-     "bortaKaglor": 1546,
-     "hemmaPoang": 3,
-     "bortaPoang": 2
-    },
-    {
-     "serie": 2,
-     "hemmaKaglor": 1577,
-     "bortaKaglor": 1434,
-     "hemmaPoang": 3,
-     "bortaPoang": 2
-    },
-    {
-     "serie": 3,
-     "hemmaKaglor": 1551,
-     "bortaKaglor": 1563,
-     "hemmaPoang": 1,
-     "bortaPoang": 4
-    },
-    {
-     "serie": 4,
-     "hemmaKaglor": 1601,
-     "bortaKaglor": 1574,
-     "hemmaPoang": 4,
-     "bortaPoang": 1
-    }
-   ],
-   "spelare": {
-    "hemma": [
-     {
-      "namn": "Tobias Sagvold",
-      "licens": "M240690TOB01",
-      "serier": [
-       185,
-       208,
-       248,
-       269
-      ],
-      "total": 910,
-      "banpoang": 3
-     },
-     {
-      "namn": "Björn Wedin",
-      "licens": "M250372BJÖ01",
-      "serier": [
-       217,
-       221,
-       214,
-       209
-      ],
-      "total": 861,
-      "banpoang": 2
-     },
-     {
-      "namn": "Linus Vedin",
-      "licens": "M070794LIN01",
-      "serier": [
-       207,
-       234,
-       221,
-       172
-      ],
-      "total": 834,
-      "banpoang": 3
-     },
-     {
-      "namn": "Magnus Melander",
-      "licens": "M020180MAG01",
-      "serier": [
-       223,
-       192,
-       177,
-       237
-      ],
-      "total": 829,
-      "banpoang": 2
-     },
-     {
-      "namn": "Lars Backlund",
-      "licens": "M170163LAR01",
-      "serier": [
-       190,
-       208,
-       176,
-       192
-      ],
-      "total": 766,
-      "banpoang": 2
-     },
-     {
-      "namn": "Daniel Wallanger",
-      "licens": "M050282DAN01",
-      "serier": [
-       243,
-       171,
-       190,
-       135
-      ],
-      "total": 739,
-      "banpoang": 1
-     },
-     {
-      "namn": "Mattias Jonsson",
-      "licens": "M040182MAT01",
-      "serier": [
-       217,
-       158,
-       174,
-       163
-      ],
-      "total": 712,
-      "banpoang": 1
-     },
-     {
-      "namn": "Mikael Olsson",
-      "licens": "M130965MIK01",
-      "serier": [
-       192,
-       185,
-       151,
-       0
-      ],
-      "total": 528,
-      "banpoang": 1
-     },
-     {
-      "namn": "Stefan Borgström",
-      "licens": "M270463STE01",
-      "serier": [
-       224,
-       0,
-       0,
-       0
-      ],
-      "total": 224,
-      "banpoang": 1
-     }
-    ],
-    "borta": [
-     {
-      "namn": "Caroline Olofsson",
-      "licens": "K300494CAR02",
-      "serier": [
-       257,
-       206,
-       225,
-       169
-      ],
-      "total": 857,
-      "banpoang": 3
-     },
-     {
-      "namn": "Jessica Ström",
-      "licens": "K110975JES01",
-      "serier": [
-       227,
-       211,
-       205,
-       199
-      ],
-      "total": 842,
-      "banpoang": 3
-     },
-     {
-      "namn": "Magnus Nilsson",
-      "licens": "M030866MAG01",
-      "serier": [
-       173,
-       203,
-       180,
-       248
-      ],
-      "total": 804,
-      "banpoang": 1
-     },
-     {
-      "namn": "Jojje Ström",
-      "licens": "M010602JOJ01",
-      "serier": [
-       184,
-       155,
-       202,
-       232
-      ],
-      "total": 773,
-      "banpoang": 1
-     },
-     {
-      "namn": "Peter Hellström",
-      "licens": "M240570PET76",
-      "serier": [
-       192,
-       197,
-       182,
-       201
-      ],
-      "total": 772,
-      "banpoang": 3
-     },
-     {
-      "namn": "Urban Norman",
-      "licens": "M060764URB01",
-      "serier": [
-       194,
-       154,
-       200,
-       187
-      ],
-      "total": 735,
-      "banpoang": 1
-     },
-     {
-      "namn": "Joakim Wingstedt",
-      "licens": "M020563JOA01",
-      "serier": [
-       156,
-       163,
-       196,
-       157
-      ],
-      "total": 672,
-      "banpoang": 1
-     },
-     {
-      "namn": "L-E. Hellström",
-      "licens": "M280763LAR03",
-      "serier": [
-       163,
-       145,
-       173,
-       181
-      ],
-      "total": 662,
-      "banpoang": 3
-     }
-    ]
-   }
-  },
-  {
    "id": 3304424,
    "omgang": 8,
    "datum": "2026-11-14",
@@ -1332,6 +1858,263 @@
       ],
       "total": 198,
       "banpoang": 0
+     }
+    ]
+   }
+  },
+  {
+   "id": 3304427,
+   "omgang": 8,
+   "datum": "2026-11-14",
+   "tid": "11:00",
+   "hemma": "BK Flash",
+   "borta": "Junsele BK",
+   "hemmaKlubbId": 7478,
+   "bortaKlubbId": 45724,
+   "hall": "Härnösand Parkaden",
+   "oljeprofil": "EA 42 2026",
+   "spelad": true,
+   "hemmaPoang": 11,
+   "bortaPoang": 9,
+   "hemmaKaglor": 6403,
+   "bortaKaglor": 6117,
+   "serier": [
+    {
+     "serie": 1,
+     "hemmaKaglor": 1674,
+     "bortaKaglor": 1546,
+     "hemmaPoang": 3,
+     "bortaPoang": 2
+    },
+    {
+     "serie": 2,
+     "hemmaKaglor": 1577,
+     "bortaKaglor": 1434,
+     "hemmaPoang": 3,
+     "bortaPoang": 2
+    },
+    {
+     "serie": 3,
+     "hemmaKaglor": 1551,
+     "bortaKaglor": 1563,
+     "hemmaPoang": 1,
+     "bortaPoang": 4
+    },
+    {
+     "serie": 4,
+     "hemmaKaglor": 1601,
+     "bortaKaglor": 1574,
+     "hemmaPoang": 4,
+     "bortaPoang": 1
+    }
+   ],
+   "spelare": {
+    "hemma": [
+     {
+      "namn": "Tobias Sagvold",
+      "licens": "M240690TOB01",
+      "serier": [
+       185,
+       208,
+       248,
+       269
+      ],
+      "total": 910,
+      "banpoang": 3
+     },
+     {
+      "namn": "Björn Wedin",
+      "licens": "M250372BJÖ01",
+      "serier": [
+       217,
+       221,
+       214,
+       209
+      ],
+      "total": 861,
+      "banpoang": 2
+     },
+     {
+      "namn": "Linus Vedin",
+      "licens": "M070794LIN01",
+      "serier": [
+       207,
+       234,
+       221,
+       172
+      ],
+      "total": 834,
+      "banpoang": 3
+     },
+     {
+      "namn": "Magnus Melander",
+      "licens": "M020180MAG01",
+      "serier": [
+       223,
+       192,
+       177,
+       237
+      ],
+      "total": 829,
+      "banpoang": 2
+     },
+     {
+      "namn": "Lars Backlund",
+      "licens": "M170163LAR01",
+      "serier": [
+       190,
+       208,
+       176,
+       192
+      ],
+      "total": 766,
+      "banpoang": 2
+     },
+     {
+      "namn": "Daniel Wallanger",
+      "licens": "M050282DAN01",
+      "serier": [
+       243,
+       171,
+       190,
+       135
+      ],
+      "total": 739,
+      "banpoang": 1
+     },
+     {
+      "namn": "Mattias Jonsson",
+      "licens": "M040182MAT01",
+      "serier": [
+       217,
+       158,
+       174,
+       163
+      ],
+      "total": 712,
+      "banpoang": 1
+     },
+     {
+      "namn": "Mikael Olsson",
+      "licens": "M130965MIK01",
+      "serier": [
+       192,
+       185,
+       151,
+       0
+      ],
+      "total": 528,
+      "banpoang": 1
+     },
+     {
+      "namn": "Stefan Borgström",
+      "licens": "M270463STE01",
+      "serier": [
+       224,
+       0,
+       0,
+       0
+      ],
+      "total": 224,
+      "banpoang": 1
+     }
+    ],
+    "borta": [
+     {
+      "namn": "Caroline Olofsson",
+      "licens": "K300494CAR02",
+      "serier": [
+       257,
+       206,
+       225,
+       169
+      ],
+      "total": 857,
+      "banpoang": 3
+     },
+     {
+      "namn": "Jessica Ström",
+      "licens": "K110975JES01",
+      "serier": [
+       227,
+       211,
+       205,
+       199
+      ],
+      "total": 842,
+      "banpoang": 3
+     },
+     {
+      "namn": "Magnus Nilsson",
+      "licens": "M030866MAG01",
+      "serier": [
+       173,
+       203,
+       180,
+       248
+      ],
+      "total": 804,
+      "banpoang": 1
+     },
+     {
+      "namn": "Jojje Ström",
+      "licens": "M010602JOJ01",
+      "serier": [
+       184,
+       155,
+       202,
+       232
+      ],
+      "total": 773,
+      "banpoang": 1
+     },
+     {
+      "namn": "Peter Hellström",
+      "licens": "M240570PET76",
+      "serier": [
+       192,
+       197,
+       182,
+       201
+      ],
+      "total": 772,
+      "banpoang": 3
+     },
+     {
+      "namn": "Urban Norman",
+      "licens": "M060764URB01",
+      "serier": [
+       194,
+       154,
+       200,
+       187
+      ],
+      "total": 735,
+      "banpoang": 1
+     },
+     {
+      "namn": "Joakim Wingstedt",
+      "licens": "M020563JOA01",
+      "serier": [
+       156,
+       163,
+       196,
+       157
+      ],
+      "total": 672,
+      "banpoang": 1
+     },
+     {
+      "namn": "L-E. Hellström",
+      "licens": "M280763LAR03",
+      "serier": [
+       163,
+       145,
+       173,
+       181
+      ],
+      "total": 662,
+      "banpoang": 3
      }
     ]
    }
@@ -9520,57 +10303,6 @@
    }
   },
   {
-   "id": 3304429,
-   "omgang": 9,
-   "datum": "2026-11-26",
-   "tid": "19:00",
-   "hemma": "BK Prana",
-   "borta": "Piteå BK",
-   "hemmaKlubbId": 7351,
-   "bortaKlubbId": 6730,
-   "hall": "Skellefteå Bowlingkompaniet",
-   "oljeprofil": "EA 42 2026",
-   "spelad": false,
-   "hemmaPoang": null,
-   "bortaPoang": null,
-   "hemmaKaglor": null,
-   "bortaKaglor": null
-  },
-  {
-   "id": 3304426,
-   "omgang": 10,
-   "datum": "2026-11-28",
-   "tid": "09:40",
-   "hemma": "Jonsta BK",
-   "borta": "BK Saiwa",
-   "hemmaKlubbId": 7347,
-   "bortaKlubbId": 56025,
-   "hall": "Lycksele Bowlinghall",
-   "oljeprofil": "Ingen OljeProfil",
-   "spelad": false,
-   "hemmaPoang": null,
-   "bortaPoang": null,
-   "hemmaKaglor": null,
-   "bortaKaglor": null
-  },
-  {
-   "id": 3304433,
-   "omgang": 10,
-   "datum": "2026-11-28",
-   "tid": "15:00",
-   "hemma": "BK Prana",
-   "borta": "BK Saiwa",
-   "hemmaKlubbId": 7351,
-   "bortaKlubbId": 56025,
-   "hall": "Skellefteå Bowlingkompaniet",
-   "oljeprofil": "EA 42 2026",
-   "spelad": false,
-   "hemmaPoang": null,
-   "bortaPoang": null,
-   "hemmaKaglor": null,
-   "bortaKaglor": null
-  },
-  {
    "id": 3304437,
    "omgang": 12,
    "datum": "2027-01-09",
@@ -9741,15 +10473,15 @@
    "bortaKaglor": null
   },
   {
-   "id": 3304447,
+   "id": 3304451,
    "omgang": 15,
    "datum": "2027-02-13",
-   "tid": "11:00",
-   "hemma": "Bodens BS",
-   "borta": "Jonsta BK",
-   "hemmaKlubbId": 6717,
-   "bortaKlubbId": 7347,
-   "hall": "Boden Strajk Alley",
+   "tid": "12:00",
+   "hemma": "BK Fjällräven",
+   "borta": "BK Prana",
+   "hemmaKlubbId": 6733,
+   "bortaKlubbId": 7351,
+   "hall": "Kiruna Bowlinghall",
    "oljeprofil": "Ingen OljeProfil",
    "spelad": false,
    "hemmaPoang": null,
@@ -9775,14 +10507,31 @@
    "bortaKaglor": null
   },
   {
-   "id": 3304451,
+   "id": 3304447,
    "omgang": 15,
    "datum": "2027-02-13",
-   "tid": "12:00",
+   "tid": "14:00",
+   "hemma": "Bodens BS",
+   "borta": "Jonsta BK",
+   "hemmaKlubbId": 6717,
+   "bortaKlubbId": 7347,
+   "hall": "Boden Strajk Alley",
+   "oljeprofil": "Ingen OljeProfil",
+   "spelad": false,
+   "hemmaPoang": null,
+   "bortaPoang": null,
+   "hemmaKaglor": null,
+   "bortaKaglor": null
+  },
+  {
+   "id": 3304401,
+   "omgang": 15,
+   "datum": "2027-02-14",
+   "tid": "10:00",
    "hemma": "BK Fjällräven",
-   "borta": "BK Prana",
+   "borta": "Jonsta BK",
    "hemmaKlubbId": 6733,
-   "bortaKlubbId": 7351,
+   "bortaKlubbId": 7347,
    "hall": "Kiruna Bowlinghall",
    "oljeprofil": "Ingen OljeProfil",
    "spelad": false,
@@ -9801,23 +10550,6 @@
    "hemmaKlubbId": 7478,
    "bortaKlubbId": 6730,
    "hall": "Härnösand Parkaden",
-   "oljeprofil": "Ingen OljeProfil",
-   "spelad": false,
-   "hemmaPoang": null,
-   "bortaPoang": null,
-   "hemmaKaglor": null,
-   "bortaKaglor": null
-  },
-  {
-   "id": 3304401,
-   "omgang": 15,
-   "datum": "2027-02-14",
-   "tid": "10:00",
-   "hemma": "BK Fjällräven",
-   "borta": "Jonsta BK",
-   "hemmaKlubbId": 6733,
-   "bortaKlubbId": 7347,
-   "hall": "Kiruna Bowlinghall",
    "oljeprofil": "Ingen OljeProfil",
    "spelad": false,
    "hemmaPoang": null,
